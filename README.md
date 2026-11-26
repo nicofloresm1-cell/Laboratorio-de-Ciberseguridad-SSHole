@@ -122,7 +122,6 @@ Se debe revisar la información de autenticación para identificar conexiones SS
 
 El objetivo es determinar si el atacante consiguió acceso mediante el bypass de autenticación de SSHole.
 
-**Resultado:** pendiente de incorporar la evidencia extraída de los registros originales.
 
 ### 4.4. Identificación de la cuenta comprometida
 
@@ -130,7 +129,6 @@ Se debe examinar `/etc/shadow` para identificar las cuentas cuyo campo de contra
 
 También se debe revisar el historial de comandos para determinar qué usuario fue utilizado durante la intrusión.
 
-**Resultado:** pendiente de validación con los archivos originales.
 
 ### 4.5. Reconocimiento de la red interna
 
@@ -138,7 +136,6 @@ Se debe examinar el historial de comandos de la cuenta comprometida y el archivo
 
 El propósito es identificar el comando utilizado para escanear la red accesible desde el servidor comprometido y localizar posibles sistemas internos de desarrollo.
 
-**Resultado:** pendiente de incorporar el comando y los resultados del escaneo.
 
 ### 4.6. Exfiltración de información
 
@@ -151,7 +148,6 @@ Se debe identificar:
 - Herramienta utilizada para realizar la transferencia.
 - Posibles acciones de eliminación de rastros.
 
-**Resultado:** pendiente de validar con los registros originales.
 
 
 ## 5. Conclusión
